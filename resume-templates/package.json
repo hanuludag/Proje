@@ -1,0 +1,12 @@
+{
+  "name": "ats-resume-templates",
+  "version": "1.0.0",
+  "private": true,
+  "description": "6 ATS-friendly, profession-targeted resume templates (US Letter, one page) for Etsy",
+  "scripts": {
+    "build": "node generate.js"
+  },
+  "dependencies": {
+    "docx": "^9.7.1"
+  }
+}
